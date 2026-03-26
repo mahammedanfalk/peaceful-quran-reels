@@ -1,0 +1,36 @@
+# ── Environment ──────────────────────────────────────────────────────────────
+.env
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ── Node / Frontend ──────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Generated & cached content (large / user-specific) ───────────────────────
+assets/audio_cache/*
+!assets/audio_cache/.gitkeep
+assets/pexels_cache/*
+!assets/pexels_cache/.gitkeep
+assets/local_videos/*
+!assets/local_videos/.gitkeep
+output/*
+!output/.gitkeep
+
+# ── FFmpeg temp files ────────────────────────────────────────────────────────
+backend/reel_*TEMP_*.mp4
+backend/*.filter
+backend/audio_list*.txt
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

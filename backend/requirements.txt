@@ -1,0 +1,14 @@
+uharfbuzz>=0.38.0
+freetype-py>=2.4.0
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+moviepy>=2.0.0
+pillow>=10.4.0
+arabic-reshaper==3.0.0
+python-bidi==0.6.6
+requests==2.32.3
+mutagen==1.47.0
+python-dotenv==1.0.1
+aiofiles==24.1.0
+numpy>=1.26.0
+imageio[ffmpeg]>=2.34.0
